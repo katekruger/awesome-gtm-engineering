@@ -92,6 +92,7 @@ no attribution required.
 - [Deepline](https://deepline.com) - An agent-native API, CLI, and MCP server for enrichment, waterfalls, validation, and CRM writeback from coding agents. 🧩🔌🎖️🤖⌨️
 - [Gong MCP Server](https://help.gong.io/docs/about-gong-mcp-server) - An official read-only MCP server that answers natural-language questions about accounts and deals from Gong call data. 💰🔌🎖️🤖
 - [HubSpot MCP Server](https://developers.hubspot.com/ai-tools/mcp) - An official remote MCP server giving AI agents read and write access to HubSpot CRM contacts, deals, and engagements. 🧩🔌🎖️🤖
+- [Kitchen ABM Skills](https://github.com/Kitchen-Technologies/abm-skills) - 120 open-source account-based marketing agent skills for Claude, Cursor and Codex. Covers buying committee mapping, ad creative strategy, intent signal prioritisation, and multi-channel ABM playbooks. 🔓 open source ⌨️ has CLI
 - [Salesforce Hosted MCP Server](https://www.salesforce.com/agentforce/mcp-support/model-context-protocol/) - A Salesforce-managed MCP endpoint exposing org records, flows, and Apex actions to any MCP-compatible AI agent. 💰🔌🎖️🤖
 ## Workflow Automation
 
